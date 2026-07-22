@@ -1,0 +1,20 @@
+Save Format v3.0(19990112)
+@begin Libraries
+ "ExportacaoSupply\\Bibliotecas\\es108.pbl" "";
+@end;
+@begin Objects
+ "ExportacaoSupply\\Bibliotecas\\ds_es108_divprz_nota_div.srd" "ExportacaoSupply\\Bibliotecas\\es108.pbl";
+ "ExportacaoSupply\\Bibliotecas\\ds_es108_contato_comercial.srd" "ExportacaoSupply\\Bibliotecas\\es108.pbl";
+ "ExportacaoSupply\\Bibliotecas\\ds_es108_contato_comprador.srd" "ExportacaoSupply\\Bibliotecas\\es108.pbl";
+ "ExportacaoSupply\\Bibliotecas\\ds_es108_divcnx_notas_sel.srd" "ExportacaoSupply\\Bibliotecas\\es108.pbl";
+ "ExportacaoSupply\\Bibliotecas\\ds_es108_divnor_notas_sel.srd" "ExportacaoSupply\\Bibliotecas\\es108.pbl";
+ "ExportacaoSupply\\Bibliotecas\\ds_es108_divprz_nota_div_pond.srd" "ExportacaoSupply\\Bibliotecas\\es108.pbl";
+ "ExportacaoSupply\\Bibliotecas\\ds_es108_divprz_prod_nota_div.srd" "ExportacaoSupply\\Bibliotecas\\es108.pbl";
+ "ExportacaoSupply\\Bibliotecas\\ds_es108_divcnx_notas.srd" "ExportacaoSupply\\Bibliotecas\\es108.pbl";
+ "ExportacaoSupply\\Bibliotecas\\ds_es108_divnor_notas.srd" "ExportacaoSupply\\Bibliotecas\\es108.pbl";
+ "ExportacaoSupply\\Bibliotecas\\ds_es108_divprz_notas.srd" "ExportacaoSupply\\Bibliotecas\\es108.pbl";
+ "ExportacaoSupply\\Bibliotecas\\ds_es108_lista_distrib_mensal.srd" "ExportacaoSupply\\Bibliotecas\\es108.pbl";
+ "ExportacaoSupply\\Bibliotecas\\ds_es108_lista_desconto_financeiro.srd" "ExportacaoSupply\\Bibliotecas\\es108.pbl";
+ "ExportacaoSupply\\Bibliotecas\\ds_es108_lista_distrib_eventual.srd" "ExportacaoSupply\\Bibliotecas\\es108.pbl";
+ "ExportacaoSupply\\Bibliotecas\\uo_es108_distribuidora_divergencia.sru" "ExportacaoSupply\\Bibliotecas\\es108.pbl";
+@end;

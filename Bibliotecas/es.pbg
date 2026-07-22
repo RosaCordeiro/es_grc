@@ -1,0 +1,9 @@
+Save Format v3.0(19990112)
+@begin Libraries
+ "exportacaosupply\\Bibliotecas\\es.pbl" "";
+@end;
+@begin Objects
+ "exportacaosupply\\Bibliotecas\\gf_email_log.srf" "exportacaosupply\\Bibliotecas\\es.pbl";
+ "exportacaosupply\\Bibliotecas\\es.sra" "exportacaosupply\\Bibliotecas\\es.pbl";
+ "exportacaosupply\\Bibliotecas\\p_es_exe.srj" "exportacaosupply\\Bibliotecas\\es.pbl";
+@end;
